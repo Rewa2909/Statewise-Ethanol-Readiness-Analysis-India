@@ -1,0 +1,1 @@
+{"name":"eii-server","type":"module","scripts":{"dev":"node --watch index.js","start":"node index.js"},"dependencies":{"cors":"^2.8.5","dotenv":"^18.0.6","express":"^4.19.2","mysql2":"^3.24.5"}}

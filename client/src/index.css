@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#0d1424] text-slate-100 antialiased;
+}
+
+.app-shell {
+  background:
+    radial-gradient(circle at 78% -10%, rgba(139, 92, 246, 0.08), transparent 28rem),
+    radial-gradient(circle at 20% 100%, rgba(45, 212, 191, 0.04), transparent 30rem),
+    #0d1424;
+}
+
+.app-shell .text-slate-900,
+.app-shell .text-slate-800,
+.app-shell .text-slate-700 {
+  color: #e2e8f0;
+}
+
+.app-shell .text-slate-600,
+.app-shell .text-slate-500 {
+  color: #94a3b8;
+}
+
+.app-shell [class~="bg-white"],
+.app-shell [class~="bg-white/70"],
+.app-shell [class~="bg-white/80"],
+.app-shell [class~="bg-white/90"],
+.app-shell [class~="bg-slate-50"],
+.app-shell [class~="bg-slate-100"],
+.app-shell [class~="bg-teal-50"],
+.app-shell [class~="bg-sky-50"],
+.app-shell [class~="bg-blue-50"],
+.app-shell [class~="bg-emerald-50"],
+.app-shell [class~="bg-amber-50"],
+.app-shell [class~="bg-rose-50"],
+.app-shell [class~="bg-violet-50"] {
+  background-color: #151e32 !important;
+}
+
+.app-shell [class*="bg-white/"],
+.app-shell [class*="bg-slate-50/"],
+.app-shell [class*="bg-teal-50/"],
+.app-shell [class*="bg-sky-50/"],
+.app-shell [class*="bg-blue-50/"],
+.app-shell [class*="bg-emerald-50/"],
+.app-shell [class*="bg-amber-50/"],
+.app-shell [class*="bg-rose-50/"],
+.app-shell [class*="bg-violet-50/"] {
+  background-color: #151e32 !important;
+}
+
+.app-shell [class~="bg-emerald-50"],
+.app-shell [class~="bg-teal-50"],
+.app-shell [class~="bg-sky-50"],
+.app-shell [class~="bg-blue-50"],
+.app-shell [class~="bg-amber-50"],
+.app-shell [class~="bg-rose-50"],
+.app-shell [class~="bg-violet-50"] {
+  border-color: rgba(148, 163, 184, 0.12);
+}
+
+.app-shell [class~="bg-emerald-100"],
+.app-shell [class~="bg-teal-100"],
+.app-shell [class~="bg-sky-100"],
+.app-shell [class~="bg-blue-100"],
+.app-shell [class~="bg-amber-100"],
+.app-shell [class~="bg-rose-100"],
+.app-shell [class~="bg-violet-100"] {
+  background-color: rgba(148, 163, 184, 0.12) !important;
+}
+
+.app-shell [class*="text-teal-"],
+.app-shell [class*="text-emerald-"] {
+  color: #a6b0c3 !important;
+}
+
+.app-shell [class*="text-sky-8"],
+.app-shell [class*="text-sky-9"],
+.app-shell [class*="text-blue-8"],
+.app-shell [class*="text-blue-9"],
+.app-shell [class*="text-amber-8"],
+.app-shell [class*="text-amber-9"],
+.app-shell [class*="text-violet-8"],
+.app-shell [class*="text-violet-9"] {
+  color: #a6b0c3 !important;
+}
+
+.app-shell [class*="text-rose-8"],
+.app-shell [class*="text-rose-9"] {
+  color: #fda4af !important;
+}
+
+.app-shell [class*="text-amber-8"],
+.app-shell [class*="text-amber-9"] {
+  color: #fcd34d !important;
+}
+
+.app-shell [class*="border-slate-"],
+.app-shell [class*="border-teal-"],
+.app-shell [class*="border-emerald-"],
+.app-shell [class*="border-sky-"],
+.app-shell [class*="border-blue-"] {
+  border-color: rgba(148, 163, 184, 0.14);
+}
+
+.app-shell [class~="divide-slate-100"] > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(148, 163, 184, 0.14);
+}
+
+.app-shell [class~="accent-teal-700"] {
+  accent-color: #9a8cf5;
+}
+
+.app-shell input,
+.app-shell select {
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+.app-shell table {
+  color: #cbd5e1;
+}
+
+.app-shell table thead,
+.app-shell table tbody tr {
+  border-color: rgba(255, 255, 255, 0.07);
+}
+
+.app-shell tbody tr[class~="bg-emerald-50/70"] {
+  background-color: rgba(154, 140, 245, 0.1) !important;
+}
+
+.recharts-cartesian-grid line {
+  stroke: rgba(122, 137, 165, 0.16);
+}
+
+.recharts-text,
+.recharts-legend-item-text {
+  fill: #a6b0c3;
+}
+
+.recharts-default-tooltip {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  background: #111a2e !important;
+  border-radius: 10px;
+  color: #e2e8f0;
+}
+
+.aurora-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.aurora-orb {
+  position: absolute;
+  width: min(58vw, 760px);
+  aspect-ratio: 1;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.16;
+  animation: aurora-drift 24s ease-in-out infinite alternate;
+}
+
+.aurora-orb-one {
+  top: -38%;
+  right: -14%;
+  background: radial-gradient(circle, #8b7cf6 0%, #60a5fa 42%, transparent 72%);
+}
+
+.aurora-orb-two {
+  bottom: -52%;
+  left: 18%;
+  background: radial-gradient(circle, #8b7cf6 0%, #38bdf8 44%, transparent 72%);
+  animation-delay: -12s;
+}
+
+.brand-mark {
+  animation: brand-glow 5s ease-in-out infinite;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-icon {
+  transition: transform 180ms ease;
+}
+
+.nav-item:hover .nav-icon {
+  transform: translateX(2px) scale(1.08);
+}
+
+.card-surface {
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.card-surface:hover {
+  border-color: rgb(148 163 184 / 55%);
+  box-shadow: 0 16px 38px -28px rgb(15 23 42 / 35%);
+}
+
+@keyframes aurora-drift {
+  0% { transform: translate3d(-3%, 2%, 0) scale(0.94); }
+  100% { transform: translate3d(4%, -3%, 0) scale(1.08); }
+}
+
+@keyframes brand-glow {
+  0%, 100% { box-shadow: 0 4px 12px rgb(139 92 246 / 20%); }
+  50% { box-shadow: 0 4px 20px rgb(139 92 246 / 32%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

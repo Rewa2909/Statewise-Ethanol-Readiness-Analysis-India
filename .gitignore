@@ -1,0 +1,8 @@
+node_modules/
+client/dist/
+server/data/
+mysql-data/
+.env
+.env.*
+!.env.example
+npm-debug.log*
